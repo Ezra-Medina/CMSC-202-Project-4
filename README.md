@@ -1,8 +1,4 @@
 # CMSC-202-Project-4
-I’ll review the repository structure and key files, then draft a README-style summary.# CMSC 202 Project 4
-
-A C++ command-line application that loads cipher descriptions from a text file and supports encrypting, decrypting, displaying, and exporting messages using different classical cipher algorithms.
-
 ## Features
 
 - Interactive menu-driven interface
